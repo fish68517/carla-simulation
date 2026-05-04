@@ -1,0 +1,30 @@
+https://github.com/carla-simulator/carla/releases
+
+
+已完成代码和运行文档。
+
+代码已放到根目录 `python` 文件夹：
+
+- [run_straight_avoidance.py](<E:/项目/仿真项目/python/run_straight_avoidance.py:1>)：主程序，连接 CARLA、生成主车和前方障碍车、执行直行避让、记录数据、输出曲线。
+- [plot_results.py](<E:/项目/仿真项目/python/plot_results.py:1>)：根据 CSV 单独重新绘图。
+- [requirements.txt](<E:/项目/仿真项目/python/requirements.txt:1>)：依赖文件。
+
+运行文档已新增：
+
+- [Python直行避让代码运行说明.md](<E:/项目/仿真项目/doc/Python直行避让代码运行说明.md:1>)
+
+我已做验证：两个 Python 文件通过 `py_compile` 语法检查，`--help` 命令正常。未实际连接 CARLA 运行完整实验，因为当前默认 Python 是 `3.10.6`，而你的 CARLA 0.9.13 自带的是 Python 3.7 客户端库；需要用 Python 3.7 环境运行。
+
+最小运行命令在配置好 Python 3.7 后是：
+
+```powershell
+cd E:\项目\仿真项目
+.\.venv-carla-0913\Scripts\activate
+python .\python\run_straight_avoidance.py --carla-root "D:\Software\CARLA_0.9.13\WindowsNoEditor" --port 2000 --map Town03
+```
+
+输出结果会生成到：
+
+```text
+E:\项目\仿真项目\python\output
+```

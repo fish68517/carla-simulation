@@ -1,0 +1,12 @@
+.venv-carla-0913/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+python/output/
+python/runtime/
+python/python-3.7.9-amd64.exe
+
+.DS_Store
+Thumbs.db

@@ -1,0 +1,14 @@
+/d/soft/python3.7/python.exe -m venv .venv-carla-0913
+source .venv-carla-0913/Scripts/activate
+python --version
+which python
+
+
+
+python python/run_straight_avoidance.py --carla-root "D:/Software/CARLA_0.9.13/WindowsNoEditor" --port 2000 --map Town03
+
+python python/run_straight_avoidance.py --carla-root "D:/Software/CARLA_0.9.13/WindowsNoEditor" --port 2000 --map Town03 --lead-distance 25 --duration 12 --no-plot
+
+python python/run_straight_avoidance.py --carla-root "D:/Software/CARLA_0.9.13/WindowsNoEditor" --port 2000 --map Town03 --lead-distance 25 --avoid-count 3 --duration 40 --live-plot --live-plot-interval 10
+
+
